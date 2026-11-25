@@ -1,3 +1,3 @@
 # Registro Voti
 
-![Pipeline](https://github.com/<UTENTE>/<REPOSITORY>/actions/workflows/ci.yml/badge.svg?branch=main)
+[![Pipeline](https://github.com/GuidOrZ/RegistroVoti_school/actions/workflows/ci.yml/badge.svg)](https://github.com/GuidOrZ/RegistroVoti_school/actions/workflows/ci.yml)
