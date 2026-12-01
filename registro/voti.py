@@ -11,3 +11,5 @@ def voto_valido(v):
         and not isinstance(v, bool)
         and 1 <= v <= 10
     )
+
+#Test
