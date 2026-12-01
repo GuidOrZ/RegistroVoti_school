@@ -78,3 +78,4 @@ def test_voto_minimo_un_voto():
 def test_voto_minimo_vuoto():
     with pytest.raises(ValueError):
         voto_minimo([])
+
